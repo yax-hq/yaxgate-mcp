@@ -1,0 +1,24 @@
+[project]
+name = "yaxgate-mcp"
+version = "0.1.0"
+description = "Lightweight Python/FastMCP starter template for building modular MCP servers around yaxgate and YAX-HQ services."
+authors = [
+    { name = "yaxarax", email = "yaxarax@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "fastmcp>=4.2.10",
+    "httpx>=0.29.0",
+]
+
+[project.scripts]
+yaxgate-mcp = "yaxgate_mcp.server:main"
+
+[build-system]
+requires = ["uv_build>=0.13.16,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
